@@ -1,0 +1,1 @@
+{"name": "Ars Goetica", "short_name": "Ars Goetica", "display": "standalone", "orientation": "portrait", "start_url": "./", "background_color": "#0b0912", "theme_color": "#0b0912", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
